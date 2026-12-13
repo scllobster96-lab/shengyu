@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "声屿 · 唱歌训练",
+  "short_name": "声屿",
+  "lang": "zh-Hans",
+  "description": "随时练声，听见每一次进步。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
