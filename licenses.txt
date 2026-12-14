@@ -1,5 +1,5 @@
 声屿 · 前端开源组件许可
-内置原创练习旋律与和弦以 CC0 1.0 提供。
+内置原创练习旋律、歌词与和弦以 CC0 1.0 提供。
 
 react 19.3.1
 
@@ -420,3 +420,10 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+------------------------------
+
+Meta Piano & Meta Nylon Guitar · Meta Platforms, Inc.
+CC0 1.0 Universal · https://creativecommons.org/publicdomain/zero/1.0/
+https://github.com/facebookincubator/Meta-open-sound/tree/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments
+Selected, tuned, trimmed and re-encoded as offline single-note tables.
