@@ -454,3 +454,10 @@ Meta Piano & Meta Nylon Guitar · Meta Platforms, Inc.
 CC0 1.0 Universal · https://creativecommons.org/publicdomain/zero/1.0/
 https://github.com/facebookincubator/Meta-open-sound/tree/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments
 Selected, tuned, trimmed and re-encoded as offline single-note tables.
+
+------------------------------
+
+Salamander Grand Piano V3 · Alexander Holm · SFZ map by kinwie · retuning by Markus Fiedler
+Creative Commons Attribution 3.0 Unported · https://creativecommons.org/licenses/by/3.0/
+https://github.com/sfzinstruments/SalamanderGrandPiano/tree/3382bf9496bba2486f5ab0de55a264d1dfc38404
+Meta Piano WAV v1.0.0 (CC0) and Salamander FLAC (CC BY 3.0) grouped as individual attacks. Stereo width, polarity, tuning, leading silence, release length and encoding adapted for mobile playback.
