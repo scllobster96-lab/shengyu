@@ -1,1 +1,0 @@
-(function(){var e=class extends AudioWorkletProcessor{x=new Float32Array(Math.ceil(sampleRate*3.7));i=0;start=0;process(e){let t=e[0]?.[0];return!t||(this.i||(this.start=currentFrame),this.i+t.length<=this.x.length?(this.x.set(t,this.i),this.i+=t.length,!0):(this.port.postMessage({start:this.start,input:this.x},[this.x.buffer]),!1))}};registerProcessor(`island-probe`,e)})();
