@@ -450,7 +450,7 @@ SOFTWARE.
 
 ------------------------------
 
-Meta Piano & Meta Nylon Guitar · Meta Platforms, Inc.
+Meta Piano, Meta Steel Guitar & Meta Nylon Guitar · Meta Platforms, Inc.
 CC0 1.0 Universal · https://creativecommons.org/publicdomain/zero/1.0/
 https://github.com/facebookincubator/Meta-open-sound/tree/514c926efecdb3c7812bf00eedf8e5c8d61dd681/systems/instruments
 Selected, tuned, trimmed and re-encoded as offline single-note tables.
